@@ -1,4 +1,4 @@
-![IOTA Foundation Logo](images/iota_foundation_logo.png)
+![IOTA Foundation Logo](https://github.com/iotaledger/wiki/blob/master/images/iota_foundation_logo.png?raw=true)
 
 ## IOTA Documentation
 
