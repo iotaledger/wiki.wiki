@@ -1,0 +1,3 @@
+[Home](#home)
+[IOTA Deepdive](#iota-deepdive)
+    [A Note on Trinary](#a-note-on-trinary)
