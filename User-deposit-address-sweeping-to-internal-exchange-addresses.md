@@ -1,5 +1,3 @@
-# User deposit address sweeping to internal exchange addresses
-
 ## What are sweeps?
 Sweeps are transfers from user deposit addresses to cold storage or hot wallet. They allow you to safely credit users, after moving funds from their deposit addresses. Sweeps can be sent periodically after scanning addresses for balance.
 
