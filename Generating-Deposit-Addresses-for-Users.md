@@ -1,5 +1,3 @@
-# **Generating Addresses**
-
 When generating an address, you have the option to choose between 3 security models:
 
 * 1: 81-trit security \(low\)
