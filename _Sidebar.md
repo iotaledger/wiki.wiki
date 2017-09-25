@@ -4,7 +4,5 @@
 ## [Exchange Guidelines](https://github.com/iotaledger/wiki/wiki/Exchange-Guidelines)
 #### [Generating User Deposit Addresses for Users](https://github.com/iotaledger/wiki/wiki/Generating-Deposit-Addresses-for-Users) 
 #### [User Deposit Notifications](https://github.com/iotaledger/wiki/wiki/User-Deposit-Notifications)
-#### [User deposit address sweeping to internal exchange addresses
-](https://github.com/iotaledger/wiki/wiki/User-deposit-address-sweeping-to-internal-exchange-addresses)
-#### [Generating Secure Multisig Addresses (hot and coldwallet)
-](https://github.com/iotaledger/wiki/wiki/Generating-Secure-Multisig-Addresses-(hot-and-coldwallet))
+#### [User deposit address sweeping to internal exchange addresses](https://github.com/iotaledger/wiki/wiki/User-deposit-address-sweeping-to-internal-exchange-addresses)
+#### [Generating Secure Multisig Addresses (hot and coldwallet)](https://github.com/iotaledger/wiki/wiki/Generating-Secure-Multisig-Addresses-(hot-and-coldwallet))
