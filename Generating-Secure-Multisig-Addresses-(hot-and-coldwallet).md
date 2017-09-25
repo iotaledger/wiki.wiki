@@ -1,5 +1,3 @@
-# **Generating Secure Multisig Addresses (hot and coldwallet)**
-
 In case you want to read up on how multi-signatures work in IOTA, [please click here](https://github.com/iotaledger/wiki/blob/master/multisigs.md). For exchanges intending to setup cold / hot storage setup, we encourage you to setup multi-signatures for your cold storage setup with just the `iota.lib.js` Javascript library.
 
 
